@@ -4,7 +4,7 @@ A high-performance, lightweight background service written in Go for Windows to 
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Safety Thresholds**: Filter and protect recently stopped development containers by setting an age threshold (e.g., only delete containers stopped for more than 24 hours).
 * **CLI Inspection Mode**: Run a quick, safe check using command-line arguments without modifying the config file or running a background service.
@@ -14,7 +14,7 @@ A high-performance, lightweight background service written in Go for Windows to 
 
 ---
 
-## ⚡ System Footprint
+##  System Footprint
 
 Go compiles directly to a native Windows machine code executable with zero runtime dependencies. Its footprint is extremely minimal:
 
@@ -24,7 +24,7 @@ Go compiles directly to a native Windows machine code executable with zero runti
 
 ---
 
-## 🛠️ Configuration (`config.yaml`)
+## Configuration (`config.yaml`)
 
 Manage the daemon's behavior in the `config.yaml` file located in the same directory:
 
@@ -46,7 +46,7 @@ dry_run: false
 
 ---
 
-## 🏃 How to Run
+## How to Run
 
 Make sure **Docker Desktop for Windows** is running.
 
@@ -55,7 +55,7 @@ Uses settings defined in `config.yaml` and executes on the schedule in the backg
 ```powershell
 .\docker-cleanup-daemon.exe
 ```
-
+### PS: Rewrite your hosts file if it doesn't work 
 ### 2. Check-only Dry Run (One-time)
 Quickly inspect what would be deleted and exit immediately:
 ```powershell
@@ -70,7 +70,7 @@ Executes a single cleanup run immediately and exits:
 
 ---
 
-## 🛠️ Build and Compilation
+## Build and Compilation
 
 To rebuild the binary from source:
 
@@ -79,3 +79,7 @@ To rebuild the binary from source:
    ```powershell
    go build -o docker-cleanup-daemon.exe
    ```
+
+
+   # PLEASE ENSURE THE YAML IS EDITED ACCORDING TO YOUR PARTICULAR NEED , IF NOT PLEASE CONTACT ME , NORMALLY IT WILL SCAN FOR OLD CONTAINERS AFTER EVERY 6 HOUR BUT YOU CAN CHANGE IT
+   
